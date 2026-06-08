@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+D:\SQL\java+sql\.metadata\.plugins\org.eclipse.jdt.core
+2897859496.index
+1865797976.index
+4096337382.index
+3401512414.index
+2375779314.index
+585854669.index
